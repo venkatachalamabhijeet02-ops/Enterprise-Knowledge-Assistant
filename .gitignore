@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/venv/
+backend/.venv/
+backend/.env
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Alembic / local DB (if not using Docker volume only)
+*.db
+
+# Chroma / uploads (future phases)
+backend/chroma_data/
+backend/uploads/
+
+# Secrets
+.env
+.env.local
+*.pem
